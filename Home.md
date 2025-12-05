@@ -6,6 +6,8 @@ This wiki is your central guide to using, integrating, and extending the platfor
 Discover the core features to get started building and managing your data.
 Link to the official documentation: https://data.primals.net/en/documentation/
 
+- 🧠 [Core Concepts](wiki/Concepts): Explore the fundamentals of data modeling
+- 🔌 [Custom API Endpoints](wiki/Custom-Endpoints): Create dynamic HTTP routes directly from the backend
 - 🏗️ [Data Models](https://data.primals.net/en/documentation/create-models): Structure your information.
 - 🗃️ [Data Management](https://data.primals.net/en/documentation/manage-data): Create, read, update, and delete your entries.
 - 📊 [Views (Table, Kanban)](Views): Visualize your data in different ways. *(Page to be created)*
