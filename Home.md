@@ -6,17 +6,17 @@ This wiki is your central guide to using, integrating, and extending the platfor
 Discover the core features to get started building and managing your data.
 Link to the official documentation: https://data.primals.net/en/documentation/
 
-- 🧠 [Core Concepts](wiki/Concepts): Explore the fundamentals of data modeling
-- 🔌 [Custom API Endpoints](wiki/Custom-Endpoints): Create dynamic HTTP routes directly from the backend
+- 🧠 [Core Concepts](Concepts): Explore the fundamentals of data modeling
+- 🔌 [Custom API Endpoints](Custom-Endpoints): Create dynamic HTTP routes directly from the backend
 - 🏗️ [Data Models](https://data.primals.net/en/documentation/create-models): Structure your information.
 - 🗃️ [Data Management](https://data.primals.net/en/documentation/manage-data): Create, read, update, and delete your entries.
-- 📊 [Views (Table, Kanban)](Views): Visualize your data in different ways. *(Page to be created)*
+- 📊 Views (Table, Kanban, etc...)
 - 📈 [Dashboards, KPIs, and Charts](https://data.primals.net/en/documentation/dashboards): Track your key metrics.
 - 👥 [Users](https://data.primals.net/en/documentation/users): Manage access to the platform.
 - 🔐 [Roles and Permissions](https://data.primals.net/en/documentation/roles-permissions): Define who can see and do what.
 - ⚙️ [Automation with Workflows](https://data.primals.net/en/documentation/automation-workflows): Create automated processes.
-- 🎁 [Pack Gallery](Packs-gallery): Discover ready-to-use configurations. *(Page to be created)*
-- 🤖 [AI Assistance](AI-assistance): Leverage artificial intelligence. *(Page to be created)*
+- 🎁 [Pack Gallery](Packs-gallery): Discover ready-to-use configurations.
+- 🤖 [AI Assistance](AI-assistance): Leverage artificial intelligence. 
 
 ## 🔌 Integrate with your tools
 Connect the platform to your external applications and services via our API.
@@ -28,9 +28,9 @@ Connect the platform to your external applications and services via our API.
 ## 🧩 Extend Capabilities
 Go further by developing your own features and business logic.
 
-- ⚡ [Event System](Event-system): React to events in real time. *(Page to create)*
-- 🧠 [Advanced Workflows](Advanced-workflows): Create complex logic with custom scripts. *(Page to create)*
-- 📦 [Modules](Modules): Package and share your developments. *(Page to create)*
+- ⚡ [Event System](Event-system): React to events in real time. 
+- 🧠 [Advanced Workflows](Advanced-workflows): Create complex logic with custom scripts.
+- 📦 [Modules](Modules): Package and share your developments.
 - ❤️ [Contribute to the project (CONTRIBUTING.md)](https://github.com/anonympins/data-primals-engine/blob/main/CONTRIBUTING.md): Join the developer community.
 
 ## 💻 For Developers
