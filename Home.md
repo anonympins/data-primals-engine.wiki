@@ -28,9 +28,10 @@ Connect the platform to your external applications and services via our API.
 ## 🧩 Extend Capabilities
 Go further by developing your own features and business logic.
 
-- ⚡ [Event System](Event-system): React to events in real time. 
+- ⚡ [Event System](Event-system): React to events in real time.
 - 🧠 [Advanced Workflows](Advanced-workflows): Create complex logic with custom scripts.
 - 📦 [Modules](Modules): Package and share your developments.
+- 🚀 [Sharding & Replication](sharding-replication): Scale horizontally and ensure high availability.
 - ❤️ [Contribute to the project (CONTRIBUTING.md)](https://github.com/anonympins/data-primals-engine/blob/main/CONTRIBUTING.md): Join the developer community.
 
 ## 💻 For Developers
