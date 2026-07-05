@@ -123,4 +123,4 @@ This endpoint allows you to permanently delete one or more documents.
 
 These generic CRUD endpoints provide a consistent and powerful way to interact with all your data models within the `data-primals-engine`.
 
-**Next: API Requests: The Basics**
+**[Next: Dashboards, KPI, and charts](dashboards-kpis-charts)**

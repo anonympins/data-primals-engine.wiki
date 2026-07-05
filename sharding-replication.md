@@ -153,3 +153,6 @@ Config.Set("gossipInterval", 5000); // Gossip every 5 seconds
 ```
 
 Once these steps are completed and your application instances are restarted, they will form a cluster, distribute new user data, and replicate it for high availability.
+
+
+**[Next: Contributing](CONTRIBUTING.md)**
