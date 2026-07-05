@@ -6,24 +6,24 @@ This wiki is your central guide to using, integrating, and extending the platfor
 Discover the core features to get started building and managing your data.
 Link to the official documentation: https://data.primals.net/en/documentation/
 
-- 🧠 [Core Concepts](Concepts.md): Explore the fundamentals of data modeling.
-- 🔌 [Custom API Endpoints](Custom-Endpoints.md): Create dynamic HTTP routes directly from the backend.
-- 🏗️ [Data Models](data-models.md): Structure your information.
-- 🗃️ [Data Management](data-management.md): Create, read, update, and delete your entries.
+- 🧠 [Core Concepts](Concepts): Explore the fundamentals of data modeling.
+- 🔌 [Custom API Endpoints](custom-api-endpoints): Create dynamic HTTP routes directly from the backend.
+- 🏗️ [Data Models](data-models): Structure your information.
+- 🗃️ [Data Management](data-management): Create, read, update, and delete your entries.
 - 📊 Views (Table, Kanban, etc...)
-- 📈 [Dashboards, KPIs, and Charts](dashboards-kpis-charts.md): Track your key metrics.
-- 👥 [Users](users.md): Manage access to the platform.
-- 🔐 [Roles and Permissions](roles-permissions.md): Define who can see and do what.
-- ⚙️ [Automation with Workflows](automation-workflows.md): Create automated processes.
-- 🎁 [Pack Gallery](Packs-gallery.md): Discover ready-to-use configurations.
-- 🤖 [AI Assistance](AI-assistance.md): Leverage artificial intelligence.
+- 📈 [Dashboards, KPIs, and Charts](dashboards-kpis-charts): Track your key metrics.
+- 👥 [Users](users): Manage access to the platform.
+- 🔐 [Roles and Permissions](roles-permissions): Define who can see and do what.
+- ⚙️ [Automation with Workflows](automation-workflows): Create automated processes.
+- 🎁 [Pack Gallery](Packs-gallery): Discover ready-to-use configurations.
+- 🤖 [AI Assistance](AI-assistance): Leverage artificial intelligence.
 
 ## 🔌 Integrate with your tools
 Connect the platform to your external applications and services via our API.
 
-- 📡 [API Requests](api-requests.md): The basics for interacting with the REST API.
-- 🚀 [Advanced Requests](advanced-requests.md): Filters, sorts, projections, and more.
-- 📦 [Bulk Operations](bulk-operations.md): Perform operations on large volumes of data.
+- 📡 [API Requests](api-requests): The basics for interacting with the REST API.
+- 🚀 [Advanced Requests](advanced-requests): Filters, sorts, projections, and more.
+- 📦 [Bulk Operations](bulk-operations): Perform operations on large volumes of data.
 
 ## 🧩 Extend Capabilities
 Go further by developing your own features and business logic.
