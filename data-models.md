@@ -108,6 +108,55 @@ Here is a configuration sample showcasing all three index types on a `store` mod
 1.  `name` and `description` are consolidated into a single compound **Text Search index**. A query looking for `"bakery"` will scan both fields simultaneously.
 2.  `storeCode` is given a **Standard index** because it is a unique key frequently queried for strict equality checks.
 3.  `location` uses a **Geospatial index** to enable distance-based proximity operations.
+ ### How to Query Text Indexes
+ 
+ Once a text index is configured, you can perform full-text searches across all text-indexed fields in your model using the MongoDB `$text` operator. 
+ 
+ Under the hood, the engine securely parses out the `$text` operator and places it at the very beginning of the MongoDB aggregation pipeline to maximize performance.
+ 
+ #### 1. Using the JavaScript API (`searchData`)
+ 
+ You can execute a text query directly in your server-side scripts or custom modules:
+ 
+ ```javascript
+ import { searchData } from 'data-primals-engine';
+ 
+ const user = { username: "john.doe" }; // Active user context (isolates search space)
+ 
+ const queryOptions = {
+   model: "store",
+   filter: {
+     "$text": {
+       "$search": "bakery", // Search terms
+       "$caseSensitive": false,
+       "$diacriticSensitive": false
+     }
+   },
+   limit: 10
+ };
+ 
+ const { data, count } = await searchData(queryOptions, user);
+ console.log(`Found ${count} stores matching your search.`, data);
+ ```
+ 
+ #### 2. Using the REST API (`POST /api/data/search`)
+ 
+ To search from your frontend clients, make an HTTP request to the search route:
+ 
+ *   **Route**: `POST /api/data/search?_user=john.doe`
+ *   **Headers**: `Authorization: Bearer <JWT_TOKEN>` & `Content-Type: application/json`
+ *   **Body**:
+ ```json
+ {
+   "model": "store",
+   "filter": {
+     "$text": {
+       "$search": "bakery"
+     }
+   },
+   "limit": 10
+ }
+ ```
 
 ## Example: The `product` Model
 
